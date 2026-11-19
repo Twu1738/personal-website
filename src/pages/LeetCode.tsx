@@ -1,3 +1,13 @@
+import parseQuestions from "../lib/parseQuestions";
+
 export default function LeetCode() {
-  return <p>Leetcode Page</p>;
+  const onClick = () => {
+    parseQuestions();
+  };
+  return (
+    <div>
+      <p>Leetcode Page</p>
+      <button onClick={onClick}>click me</button>
+    </div>
+  );
 }
