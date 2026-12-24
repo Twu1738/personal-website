@@ -1,7 +1,3 @@
 export default function Blog() {
-  return (
-    <>
-      <p>Blog</p>
-    </>
-  );
+  return <p>blog</p>;
 }

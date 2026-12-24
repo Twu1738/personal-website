@@ -1,7 +1,3 @@
 export default function AboutMe() {
-  return (
-    <>
-      <p>Terrence Wu</p>
-    </>
-  );
+  return <p>about me</p>;
 }

@@ -6,9 +6,9 @@ import RootLayout from "./layouts/RootLayout";
 import Home from "./pages/Home";
 import AboutMe from "./pages/AboutMe";
 import Projects from "./pages/Projects";
+import LeetCode from "./pages/LeetCode";
 import Blog from "./pages/Blog";
 import Friends from "./pages/Friends";
-import LeetCode from "./pages/Leetcode";
 
 const router = createBrowserRouter([
   {
@@ -18,9 +18,9 @@ const router = createBrowserRouter([
       { index: true, element: <Home /> },
       { path: "about-me", element: <AboutMe /> },
       { path: "projects", element: <Projects /> },
+      { path: "leetcode", element: <LeetCode /> },
       { path: "blog", element: <Blog /> },
       { path: "friends", element: <Friends /> },
-      { path: "leetcode", element: <LeetCode /> },
     ],
   },
 ]);

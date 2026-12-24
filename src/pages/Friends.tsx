@@ -1,19 +1,9 @@
 export default function Friends() {
   const friends = [
     {
-      name: "Eric Zheng",
-      website: "https://www.ericzheng.nz/",
-      story: "my og mentor and wdcc project teammate from first year",
-    },
-    {
       name: "Tushar Shaji",
       website: "https://tusharshaji.dev/",
       story: "my teammate from my first ever hackathon",
-    },
-    {
-      name: "Koutaro Yumiba",
-      website: "https://koutaroyumiba.com/",
-      story: "my goat teacher for how to be a treasurer",
     },
   ];
   return (
